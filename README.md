@@ -195,7 +195,7 @@ several hours on one GPU.
   author  = {Dao, Jiaxu and Lan, Xiaoli and Su, Youbang and Li, Zhuoying and Ma, Hangchao},
   journal = {IEEE Access},
   year    = {2026},
-  note    = {Code: https://github.com/daojiaxu/A-Controlled-Diagnostic-Study-for-Tea-Leaf-Disease-Classification}
+  note    = {Code: https://github.com/daojiaxu/Tea-Leaf-Disease-Classification}
 }
 ```
 
