@@ -1,0 +1,10 @@
+arm,role,variant,init,proj,cls,fuse_or_gate,total,delta_vs_nogate,delta_pct,matched_to_full
+NR-LeaF-Global,existing,,,327936,1799,0,329735,0,0.0,False
+NR-LeaF-Equal,existing,,,327936,1799,0,329735,0,0.0,False
+NR-LeaF-Random,existing,,,327936,1799,0,329735,0,0.0,False
+NR-LeaF-Stability,existing,,,327936,1799,0,329735,0,0.0,False
+NR-LeaF-Full,existing,,,327936,1799,131585,461320,131585,39.9063,True
+PMM-res-zero_last,stage6_b_new,res,zero_last,327936,1799,131584,461319,131584,39.906,True
+PMM-res-default,stage6_b_new,res,default,327936,1799,131584,461319,131584,39.906,True
+PMM-abs-zero_last,stage6_b_new,abs,zero_last,327936,1799,131584,461319,131584,39.906,True
+PMM-abs-default,stage6_b_new,abs,default,327936,1799,131584,461319,131584,39.906,True

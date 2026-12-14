@@ -1,0 +1,1 @@
+﻿image_path,dataset_class,label_id,has_true_lesion,box_covers_lesion,wrong_box_exists,missed_obvious_lesion,background_contamination,box_too_large,box_too_small,corrected_boxes,note

@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Reliability-Guided Local-Global Feature Aggregation for Tea Leaf Disease Classification with Noisy Automatically Generated Lesion Regions"
+abstract: >-
+  Code and aggregated results for a controlled comparison of six local-global aggregation
+  strategies for image-level tea leaf classification on TeaLeafDiseaseBD, using machine-generated
+  lesion proposals whose positions are perturbed during training. Includes the frozen-backbone
+  feature pipeline, the six arms, the parameter-matched non-gated control, the planned statistical
+  families and the figure scripts.
+type: software
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-14"
+repository-code: "https://github.com/daojiaxu/A-Controlled-Diagnostic-Study-for-Tea-Leaf-Disease-Classification"
+url: "https://github.com/daojiaxu/A-Controlled-Diagnostic-Study-for-Tea-Leaf-Disease-Classification"
+keywords:
+  - tea leaf disease classification
+  - local-global feature fusion
+  - noisy bounding boxes
+  - automatically generated lesion regions
+  - reliability-guided aggregation
+  - multiple-instance aggregation
+authors:
+  - family-names: Dao
+    given-names: Jiaxu
+    email: daojiaxu@peu.edu.cn
+    affiliation: "School of Technology, Pu'er University, Pu'er 665000, China"
+  - family-names: Lan
+    given-names: Xiaoli
+    email: lanxiaoli@peu.edu.cn
+    affiliation: "School of Technology, Pu'er University, Pu'er 665000, China"
+  - family-names: Su
+    given-names: Youbang
+    email: suyoubang@peu.edu.cn
+    affiliation: "School of Technology, Pu'er University, Pu'er 665000, China"
+  - family-names: Li
+    given-names: Zhuoying
+    email: lizhuoying@peu.edu.cn
+    affiliation: "School of Technology, Pu'er University, Pu'er 665000, China"
+  - family-names: Ma
+    given-names: Hangchao
+    email: mahangchao@peu.edu.cn
+    affiliation: "School of Technology, Pu'er University, Pu'er 665000, China"
+preferred-citation:
+  type: article
+  title: "Reliability-Guided Local-Global Feature Aggregation for Tea Leaf Disease Classification with Noisy Automatically Generated Lesion Regions"
+  authors:
+    - family-names: Dao
+      given-names: Jiaxu
+    - family-names: Lan
+      given-names: Xiaoli
+    - family-names: Su
+      given-names: Youbang
+    - family-names: Li
+      given-names: Zhuoying
+    - family-names: Ma
+      given-names: Hangchao
+  journal: "IEEE Access"
+  year: 2026
+  publisher:
+    name: "IEEE"
+  notes: "Manuscript submitted; volume, DOI and page numbers to be assigned by IEEE."

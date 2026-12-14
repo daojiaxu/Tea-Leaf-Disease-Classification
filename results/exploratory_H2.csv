@@ -1,0 +1,4 @@
+comparison_id,model_a,model_b,noise_type,rho,n,alternative,mean_a,sd_a,mean_b,sd_b,mean_diff,ci_lo,ci_hi,ci_method,t_statistic,p_raw,p_holm,correction_family,correction_size,cohens_dz,n_win,win_rate,test_role,notes
+H2-1,NR-LeaF-Stability,NR-LeaF-Random,translation,0.3,15,two-sided,0.877288,0.006214,0.870469,0.009928,0.006819,0.002270,0.011368,paired_t_95CI_two_sided,3.2149,0.00623263,0.0128663,H2_exploratory_holm_m3,3,0.8301,12/15,0.8000,primary,
+H2-2,NR-LeaF-Equal,NR-LeaF-Global,translation,0.3,15,two-sided,0.869705,0.006368,0.885032,0.016141,-0.015327,-0.024988,-0.005667,paired_t_95CI_two_sided,-3.4028,0.00428878,0.0128663,H2_exploratory_holm_m3,3,-0.8786,2/15,0.1333,primary,
+H2-3,NR-LeaF-Full,NR-LeaF-Global,translation,0.3,15,two-sided,0.888098,0.007273,0.885032,0.016141,0.003066,-0.005916,0.012047,paired_t_95CI_two_sided,0.7320,0.476221,0.476221,H2_exploratory_holm_m3,3,0.1890,7/15,0.4667,primary,

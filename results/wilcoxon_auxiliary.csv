@@ -1,0 +1,9 @@
+comparison_id,alternative,statistic,p_raw,p_holm,test_role,correction_applied,zero_method,method,n_zero_diff,n_nonzero_diff,estimable,note
+H1a,greater,120.0000,3.05176e-05,NA,auxiliary,false,wilcox,auto,0,15,true,zero differences (n=0) handled with scipy zero_method='wilcox'
+H1b-1,greater,120.0000,3.05176e-05,NA,auxiliary,false,wilcox,auto,0,15,true,zero differences (n=0) handled with scipy zero_method='wilcox'
+H1b-2,greater,120.0000,3.05176e-05,NA,auxiliary,false,wilcox,auto,0,15,true,zero differences (n=0) handled with scipy zero_method='wilcox'
+H1c-1,greater,114.0000,0.000427246,NA,auxiliary,false,wilcox,auto,0,15,true,zero differences (n=0) handled with scipy zero_method='wilcox'
+H1c-2,greater,114.0000,0.000427246,NA,auxiliary,false,wilcox,auto,0,15,true,zero differences (n=0) handled with scipy zero_method='wilcox'
+H2-1,two-sided,14.0000,0.00671387,NA,auxiliary,false,wilcox,auto,0,15,true,zero differences (n=0) handled with scipy zero_method='wilcox'
+H2-2,two-sided,15.0000,0.00836182,NA,auxiliary,false,wilcox,auto,0,15,true,zero differences (n=0) handled with scipy zero_method='wilcox'
+H2-3,two-sided,57.0000,0.890381,NA,auxiliary,false,wilcox,auto,0,15,true,zero differences (n=0) handled with scipy zero_method='wilcox'
